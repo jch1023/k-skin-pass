@@ -239,6 +239,73 @@ footer a:hover{text-decoration:underline}
 .modal-close{position:absolute;right:10px;top:8px;font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;padding:8px;color:var(--ink-3)}
 .modal .btn{width:100%}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ── free preview (teaser) ── */
+.preview{background:var(--paper)}
+.pv-grid{display:grid;gap:22px}
+@media (min-width:880px){.pv-grid{grid-template-columns:1fr 1fr;align-items:start}}
+.pv-card{border:1px solid var(--line);background:var(--card);padding:22px 22px 20px;box-shadow:var(--shadow)}
+.pv-card h3{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.01em;margin:0 0 6px}
+.pv-card .pv-sub{font-size:14.5px;line-height:1.55;color:var(--ink-2);margin:0 0 14px}
+.pv-tag{display:inline-block;font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);background:var(--green-soft);border:1px solid var(--line);padding:4px 9px;margin-bottom:12px}
+.pv-tx{display:grid;gap:12px}
+.pv-txrow{border:1px solid var(--line);background:var(--paper);padding:14px 14px 12px}
+.pv-txrow .nm{font-family:var(--font-display);font-size:21px;line-height:1.15;letter-spacing:-.01em}
+.pv-txrow .ko{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;color:var(--ink-3);margin-top:2px}
+.pv-txrow .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.pv-txrow .nums div{border-top:1px solid var(--line);padding-top:6px}
+.pv-txrow .nums .k{font-family:var(--font-mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.pv-txrow .nums b{display:block;font-family:var(--font-display);font-size:18px;line-height:1.15}
+.pv-txrow .nums .lo b{font-size:13.5px;color:var(--ink-2)}
+.pv-txrow .nums .warn b{color:var(--accent)}
+.pv-calc{display:grid;gap:10px}
+.pv-row label{display:block;font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:5px}
+.pv-row select,.pv-row input{width:100%;min-height:50px;padding:11px 12px;border:1px solid var(--line);background:var(--paper);font:inherit;font-size:16px;font-weight:600;border-radius:0;outline:none}
+.pv-row select:focus,.pv-row input:focus{border-color:var(--ink);box-shadow:0 0 0 2px var(--accent-soft)}
+.pv-row input{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.pv-seg{display:flex;border:1px solid var(--line);background:var(--paper)}
+.pv-seg button{flex:1;padding:10px 8px;font-size:13px;font-weight:600;color:var(--ink-2)}
+.pv-seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.pv-res{border:1px solid var(--line);background:var(--paper);padding:14px}
+.pv-res.fair{background:var(--green-soft);border-color:var(--green)}
+.pv-res.slight{background:#FBF0D6;border-color:var(--gold)}
+.pv-res.over{background:var(--accent-soft);border-color:var(--accent)}
+.pv-res.walk{background:#F6D6CF;border-color:var(--accent)}
+.pv-res .tag{font-family:var(--font-display);font-size:24px;line-height:1.1}
+.pv-res .ratio{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.06em;color:var(--ink-2);margin-top:2px}
+.pv-res .line{font-size:13.5px;line-height:1.5;color:var(--ink-2);margin-top:4px}
+.pv-res .rows{display:grid;gap:5px;margin-top:10px;padding-top:10px;border-top:1px solid rgba(22,19,15,.15);font-size:13px}
+.pv-res .rows div{display:flex;justify-content:space-between;gap:10px}
+.pv-res .rows b{font-family:var(--font-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pv-res .vatnote{font-size:12px;line-height:1.5;color:var(--ink-3);margin-top:10px}
+.pv-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pv-mini{padding:8px 12px;border:1px solid var(--line);background:var(--card);font-size:12.5px;font-weight:600;color:var(--ink-2)}
+.pv-mini:hover{border-color:var(--ink);color:var(--ink)}
+.pv-locked{position:relative;margin-top:22px;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow);overflow:hidden}
+.pv-locked-grid{display:grid;gap:0}
+@media (min-width:880px){.pv-locked-grid{grid-template-columns:repeat(3,1fr)}}
+.pv-lockcol{padding:18px 20px 20px;border-bottom:1px solid var(--line)}
+@media (min-width:880px){.pv-lockcol{border-bottom:0;border-right:1px solid var(--line)}.pv-lockcol:last-child{border-right:0}}
+.pv-lockcol h4{font-size:20px;letter-spacing:-.01em;margin:0 0 8px}
+.pv-lockcol .blur{filter:blur(5px);opacity:.62;user-select:none;-webkit-user-select:none;pointer-events:none;font-size:12.5px;line-height:1.7;color:var(--ink-2);font-family:var(--font-mono)}
+.pv-lockcol .blur b{display:block;color:var(--ink);font-weight:600}
+.pv-veil{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;border-top:1px solid var(--line);background:rgba(253,251,244,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.pv-veil .vt{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.pv-veil .vs{font-size:13px;color:var(--ink-2);line-height:1.5;display:block;margin-top:2px}
+.pv-veil .btn{padding:13px 20px;font-size:14.5px}
+/* series cross-sell */
+.series{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.series-grid{display:grid;gap:16px;margin-top:6px}
+@media (min-width:760px){.series-grid{grid-template-columns:1fr 1fr}}
+.sp{display:block;border:1px solid var(--line);background:var(--card);padding:20px 20px 18px;text-decoration:none;transition:border-color .15s ease,transform .15s ease}
+.sp:hover{border-color:var(--ink);transform:translateY(-1px)}
+.sp .k{font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.sp .t{font-family:var(--font-display);font-size:26px;line-height:1.1;margin:5px 0 5px;letter-spacing:-.01em}
+.sp .d{font-size:14px;line-height:1.55;color:var(--ink-2)}
+.sp.this{border-color:var(--accent);background:var(--accent-soft)}
+.sp.this .k{color:var(--accent)}
+.sp .go{display:inline-block;margin-top:10px;font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+@media (max-width:640px){.pv-veil .btn{width:100%}}
 </style>
 </head>
 <body>
@@ -249,6 +316,7 @@ footer a:hover{text-decoration:underline}
     <nav class="topnav" aria-label="Sections">
       <a href="#why">Why</a>
       <a href="#inside">Inside</a>
+      <a href="#preview">Preview</a>
       <a href="#look">Look</a>
       <a href="#compare">Compare</a>
       <a href="#faq">FAQ</a>
@@ -421,6 +489,120 @@ footer a:hover{text-decoration:underline}
   </div>
 </section>
 
+<section id="preview" class="preview">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Free preview <span class="dot">·</span> no sign-up</p>
+      <h2>Two treatments and a VAT checker, <em>on the house.</em></h2>
+      <p>The price index and the quote checker are the two tools the pass is built on. Here is a working slice of both: two real treatment benchmarks and the VAT calculator. The full 27-treatment index, the self-booking routes and the four-language counter cards stay in the pass.</p>
+    </div>
+    <div class="pv-grid">
+      <div class="pv-card">
+        <span class="pv-tag">Free · 2 of 27 treatments</span>
+        <h3>What locals pay — two cards</h3>
+        <p class="pv-sub">Korean event median, the range locals see, and the line above which a quote stops looking like a local price (checked 16 Dec 2026; VAT included where listed).</p>
+        <div class="pv-tx">
+          <div class="pv-txrow">
+            <div class="nm">InMode FX · full face</div>
+            <div class="ko">인모드 FX 얼굴 전체</div>
+            <div class="nums">
+              <div class="lo"><span class="k">Local range</span><b>₩85,000–190,000</b></div>
+              <div><span class="k">Korean median</span><b>₩150,000</b></div>
+              <div class="warn"><span class="k">Walk-away line</span><b>₩300,000</b></div>
+            </div>
+          </div>
+          <div class="pv-txrow">
+            <div class="nm">Rejuran Healer 2cc</div>
+            <div class="ko">리쥬란 힐러 2cc</div>
+            <div class="nums">
+              <div class="lo"><span class="k">Local range</span><b>₩139,000–286,000</b></div>
+              <div><span class="k">Korean median</span><b>₩180,000</b></div>
+              <div class="warn"><span class="k">Walk-away line</span><b>₩350,000</b></div>
+            </div>
+          </div>
+        </div>
+        <p class="pv-sub" style="margin:12px 0 0;font-size:12.5px;color:var(--ink-3)">25 more treatments — Ultherapy, Thermage, Potenza, Juvelook, botox, Pico and more — are locked below.</p>
+      </div>
+      <div class="pv-card">
+        <span class="pv-tag">Free · VAT checker</span>
+        <h3>Type the quote. See the VAT and the verdict.</h3>
+        <p class="pv-sub">Clinics often quote “VAT 별도” — 10 % more at the desk. The checker adds the VAT, compares the real total with the Korean median and says pay, push back or walk.</p>
+        <div class="pv-calc">
+          <div class="pv-row">
+            <label for="pvTx">Treatment</label>
+            <select id="pvTx">
+              <option value="inmode" selected>InMode FX · full face · median ₩150,000</option>
+              <option value="rejuran2">Rejuran Healer 2cc · median ₩180,000</option>
+            </select>
+          </div>
+          <div class="pv-row">
+            <label for="pvQuote">Quote at the desk (₩)</label>
+            <input id="pvQuote" type="text" inputmode="numeric" value="300000" autocomplete="off">
+          </div>
+          <div class="pv-row">
+            <label id="pvVatLbl">Is the quote VAT included?</label>
+            <div class="pv-seg" role="group" aria-labelledby="pvVatLbl">
+              <button type="button" data-vat="excluded" aria-pressed="true">VAT 별도 · +10%</button>
+              <button type="button" data-vat="included" aria-pressed="false">VAT included</button>
+            </div>
+          </div>
+          <div class="pv-res" id="pvRes" aria-live="polite"></div>
+          <div class="pv-actions">
+            <button class="pv-mini" id="pvReset" type="button">Reset example</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pv-locked" aria-label="Locked parts of the pass">
+      <div class="pv-locked-grid">
+        <div class="pv-lockcol">
+          <h4>🔒 27-treatment index</h4>
+          <div class="blur" aria-hidden="true"><b>Ultherapy PRIME 300</b>median · range · caution line · catch<br><b>Thermage FLX 300</b>median · range · caution line · catch<br><b>Shrink · Potenza · Juvelook</b>median · range · caution line<br><b>Skin botox · jaw botox · Pico</b>+ 12 more treatments</div>
+        </div>
+        <div class="pv-lockcol">
+          <h4>🔒 Self-booking routes</h4>
+          <div class="blur" aria-hidden="true"><b>Naver Reservation</b>the clinic’s own booking page<br><b>KakaoTalk channel</b>channel add · English template<br><b>Instagram DM</b>what to ask · what to send<br><b>No broker, no 010 middleman</b>first-visit conditions to confirm</div>
+        </div>
+        <div class="pv-lockcol">
+          <h4>🔒 4-language counter cards</h4>
+          <div class="blur" aria-hidden="true"><b>Card 01 · single-session price</b>Korean line · EN · 日本語 · 中文 · ไทย<br><b>Card 04 · VAT-inclusive total</b>Korean line · EN · 日本語 · 中文 · ไทย<br><b>Card 08 · brand and units</b>Korean line · EN · 日本語 · 中文 · ไทย<br><b>12 cards in all</b>hand the phone across the desk</div>
+        </div>
+      </div>
+      <div class="pv-veil">
+        <div>
+          <div class="vt">🔒 The full pass unlocks all 27 treatments, the self-booking routes and the 12 counter cards in four languages.</div>
+          <span class="vs">One-time $15 · 21 translated failure stories · 4 district maps · no account.</span>
+        </div>
+        <button class="btn accent" data-buy="pass" type="button">🔒 Unlock Full Pass · $15</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="series" id="series">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Seoul Trip Pass Series <span class="dot">·</span> independent travel passes</p>
+      <h2>Two Seoul errands. <em>Two independent passes.</em></h2>
+      <p><b>K-Skin Pass</b> is Vol. 01 — the Seoul skin-clinic price index, for the consultation desk. <b>K-Optic Pass</b> is Vol. 02 — the same format for the optical counter: prices, the hour, the Korean sheet, the exit. Each pass stands alone; neither recommends a shop or clinic, books anything or takes a commission.</p>
+    </div>
+    <div class="series-grid">
+      <div class="sp this">
+        <div class="k">Vol. 01 · Seoul Trip Pass Series · this pass</div>
+        <div class="t">K-Skin Pass</div>
+        <div class="d">Seoul skin-clinic price index — 27 treatments, quote checker, counter cards, district maps.</div>
+      </div>
+      <a class="sp" href="https://jch1023.github.io/k-optic-pass/">
+        <div class="k">Vol. 02 · Seoul Trip Pass Series</div>
+        <div class="t">K-Optic Pass →</div>
+        <div class="d">Seoul lens &amp; frame price index — 15 specs, quote autopsy, 1-hour checker, Korean order sheet, timing board, lens-envelope check, four districts. Getting glasses on the same trip? Open the Vol. 02 landing.</div>
+        <span class="go">Visit K-Optic Pass →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section class="look" id="look">
   <div class="wrap">
     <div class="sec-head">
@@ -580,7 +762,7 @@ footer a:hover{text-decoration:underline}
     <div class="foot-grid">
       <div>
         <h4>What this is</h4>
-        <p>An independent price index and self-prep guide for visitors getting skin treatment in Seoul. Built from publicly listed Korean clinic prices, Korean-language reviews, Reddit trip reports and Korean dermatology columns, checked in December 2026.</p>
+        <p>An independent price index and self-prep guide for visitors getting skin treatment in Seoul. Built from publicly listed Korean clinic prices, Korean-language reviews, Reddit trip reports and Korean dermatology columns, checked in December 2026. Part of the <a href="https://jch1023.github.io/k-optic-pass/" style="color:var(--ink-2);font-weight:600;text-decoration:underline">Seoul Trip Pass Series</a>, with K-Optic Pass.</p>
       </div>
       <div>
         <h4>What it is not</h4>
@@ -721,6 +903,73 @@ var CHECKOUT = {
   document.querySelectorAll('[data-buy="companion"]').forEach(function (b) {
     b.addEventListener('click', function (e) { e.preventDefault(); openModal('companion'); });
   });
+})();
+</script>
+<script>
+/* ── Free preview: VAT + quote checker sampler (InMode FX, Rejuran Healer 2cc) ── */
+(function () {
+  'use strict';
+  var TX = {
+    inmode:   { name: 'InMode FX · full face', mid: 150000 },
+    rejuran2: { name: 'Rejuran Healer 2cc',   mid: 180000 }
+  };
+  var FX = 1336;
+  var txEl = document.getElementById('pvTx'), qEl = document.getElementById('pvQuote'), res = document.getElementById('pvRes'), reset = document.getElementById('pvReset');
+  if (!txEl || !qEl || !res) { return; }
+  var vat = 'excluded';
+  var segBtns = document.querySelectorAll('.pv-seg [data-vat]');
+  function krw(n) { return '₩' + Math.round(n).toLocaleString('en-US'); }
+  function usd(n) { return 'US$' + Math.round(n / FX).toLocaleString('en-US'); }
+  function num(v) { var n = parseInt(String(v).replace(/[^0-9]/g, ''), 10); return isNaN(n) ? 0 : n; }
+  function render() {
+    var t = TX[txEl.value] || TX.inmode;
+    var q = num(qEl.value);
+    if (!q) {
+      res.className = 'pv-res';
+      res.innerHTML = '<div class="tag">Type a number</div><div class="line">Enter what the desk quoted — the checker adds the VAT, compares it with the Korean median and gives a verdict.</div>';
+      return;
+    }
+    var included = vat === 'included';
+    var total = included ? q : Math.round(q * 1.1);
+    var vatAmt = included ? Math.round(q * 10 / 110) : Math.round(q * 0.1);
+    var ratio = total / t.mid;
+    var cls, tag, line;
+    if (ratio <= 1.15) { cls = 'fair'; tag = 'Fair price'; line = 'At or near the Korean event price. Pay it — after the tip and shot-count checks.'; }
+    else if (ratio <= 1.5) { cls = 'slight'; tag = 'Slight tourist markup'; line = 'A small English-service premium. Show the Korean-price card and push for the Korean event price.'; }
+    else if (ratio <= 2.0) { cls = 'over'; tag = 'Overpriced'; line = 'Well above the local benchmark. Get a second quote from a clinic with a listed price.'; }
+    else { cls = 'walk'; tag = 'Walk-away quote'; line = 'The classic foreigner markup — more than twice the Korean price. Try another clinic or a listed event price.'; }
+    var diff = total - t.mid;
+    var diffTxt = (diff >= 0 ? '+' : '−') + krw(Math.abs(diff)) + ' (' + (diff >= 0 ? '+' : '−') + usd(Math.abs(diff)) + ')';
+    res.className = 'pv-res ' + cls;
+    res.innerHTML =
+      '<div class="tag">' + tag + '</div>' +
+      '<div class="ratio">' + ratio.toFixed(2) + '× the Korean median</div>' +
+      '<div class="line">' + line + '</div>' +
+      '<div class="rows">' +
+        '<div><span>Total at the desk (' + (included ? 'VAT included' : 'incl. 10% VAT') + ')</span><b>' + krw(total) + '</b></div>' +
+        '<div><span>VAT ' + (included ? 'inside the quote' : 'added') + '</span><b>' + (included ? '' : '+') + krw(vatAmt) + '</b></div>' +
+        '<div><span>Korean median · ' + t.name + '</span><b>' + krw(t.mid) + '</b></div>' +
+        '<div><span>vs the median</span><b>' + diffTxt + '</b></div>' +
+      '</div>' +
+      '<div class="vatnote">2026: the foreign-tourist VAT refund on cosmetic medical services is ₩0 (Act No. 21467, §107-3) — the VAT does not come back. Tax refund applies to goods, not procedures.</div>';
+  }
+  qEl.addEventListener('input', function () { qEl.value = qEl.value.replace(/[^0-9]/g, ''); render(); });
+  txEl.addEventListener('change', render);
+  segBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      vat = b.getAttribute('data-vat');
+      segBtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render();
+    });
+  });
+  if (reset) {
+    reset.addEventListener('click', function () {
+      txEl.value = 'inmode'; qEl.value = '300000'; vat = 'excluded';
+      segBtns.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-vat') === 'excluded' ? 'true' : 'false'); });
+      render();
+    });
+  }
+  render();
 })();
 </script>
 </body>
